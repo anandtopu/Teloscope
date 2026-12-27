@@ -78,8 +78,8 @@ agentlens/
 ### Docker Compose (Self-Hosted)
 
 ```bash
-git clone https://github.com/your-org/agentlens
-cd agentlens
+git clone https://github.com/anandtopu/Teloscope.git
+cd Teloscope
 cp .env.example .env
 docker compose -f docker/docker-compose.yml up -d
 # Dashboard: http://localhost:3000
@@ -126,3 +126,9 @@ Copy `.env.example` to `.env` and configure:
 ## License
 
 MIT © AgentLens Contributors
+
+## Related projects
+
+- [Python Multi-Agent Examples](https://github.com/anandtopu/python-ai-agents-demo): handoffs, debate, evaluation and tracing
+- [SentinelRAG](https://github.com/anandtopu/sentinal-rag): multi-tenant enterprise RAG platform
+- [MockAgents](https://github.com/mockagents/mockagents): mock LLM, MCP and A2A services to test agents offline
